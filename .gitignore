@@ -1,0 +1,22 @@
+# build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+# local config and secrets: never commit
+local.properties
+.env
+.env.*
+secrets/
+*.jks
+*.keystore
+*.p12
+config/release-signing.properties
+google-services.json
+# proxy runtime state and deps
+server/proxy/state/
+node_modules/
+.idea/
